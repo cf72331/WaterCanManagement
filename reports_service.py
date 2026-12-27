@@ -82,3 +82,4 @@ def get_uninvoiced_deliveries(user_id):
 
     finally:
         connection.close()
+        
